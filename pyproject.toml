@@ -1,0 +1,17 @@
+[project]
+name = "afk"
+version = "0.1.0"
+description = "AFK Agents - CLI for running Claude agents"
+requires-python = ">=3.10"
+dependencies = ["click>=8.0"]
+
+[project.scripts]
+afk = "run:cli"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["run"]
+packages = ["utils"]
